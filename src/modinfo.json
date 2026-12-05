@@ -1,0 +1,6 @@
+{
+  "title": "No Enemy Dark Glow",
+  "author": "Aftonstjarna",
+  "version": "1.0",
+  "description": "Zeroes out materials/ND-IR_rim.png to remove the unshaded dark-room sheen on remastered characters and objects."
+}
