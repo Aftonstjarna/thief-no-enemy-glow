@@ -20,6 +20,12 @@ Overrides materials/ND-IR_rim.png from the Remastered Graphics pack with solid
 black (#000000), removing the unshaded rim highlight without affecting normal
 in-game lighting.
 
+Changelog
+---------
+v1.0
+  - Initial release: removes the unshaded dark-room rim glow added by the
+    Remastered Graphics pack.
+
 AI Notice
 ---------
 This mod and its documentation were created with AI assistance.
