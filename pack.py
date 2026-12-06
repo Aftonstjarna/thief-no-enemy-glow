@@ -8,7 +8,7 @@ from pathlib import Path
 
 MOD_NAME = 'no_enemy_glow'
 README_NAME = 'no_enemy_glow-README.md'
-NON_EXTERNAL_DIRS = {"src", "dist", "build", "scripts", "tests", "docs", "__pycache__"}
+NON_EXTERNAL_DIRS = {"src", "dist", "build", "scripts", "tests", "docs", "images", "__pycache__"}
 
 
 def find_external_dirs(repo_root: Path) -> list[Path]:

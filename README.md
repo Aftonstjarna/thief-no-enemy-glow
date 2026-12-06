@@ -6,6 +6,16 @@ Removes the faint, unshaded dark-room rim glow ("enemy glow") added by the
 Remastered Graphics pack so enemies and objects stay naturally dark in
 pitch-black shadows.
 
+## Screenshots
+
+| Before (Remastered Graphics) | After (No Enemy Dark Glow) |
+| --- | --- |
+| ![Before — unshaded dark-room rim glow](images/before.jpg) | ![After — rim glow removed](images/after.jpg) |
+
+**Worst-case example of the vanilla dark-room glow:**
+
+![Worst-case vanilla enemy dark-room glow](images/glow-worst-case.jpg)
+
 ## Installation
 
 1. Open your *Thief: The Dark Project Remastered* install folder
