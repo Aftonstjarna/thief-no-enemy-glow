@@ -1,4 +1,4 @@
-# No Enemy Dark Glow (`no_enemy_glow.kpf`)
+# No Enemy Dark Glow (`ae_neg.kpf`)
 
 **Author:** Aftonstjarna
 
@@ -20,7 +20,7 @@ pitch-black shadows.
 
 1. Open your *Thief: The Dark Project Remastered* install folder
    (In Steam: right-click the game → **Manage** → **Browse local files**).
-2. Copy `no_enemy_glow.kpf` into the `mods/` folder.
+2. Copy `ae_neg.kpf` into the `mods/` folder.
 3. Launch the game, open **Extras** → **Mods**, enable **No Enemy Dark Glow**
    (loaded above **Remastered Graphics** if load order matters), and click
    **Apply**.
@@ -33,11 +33,11 @@ Missions, and `mods/`), avoiding **Remastered Graphics** occasionally sorting
 above the mod in load order, with no `cam_mod.ini` edits or `-local` launch flag
 required:
 
-1. Open `no_enemy_glow.kpf` as a `.zip` archive (for example with 7-Zip, WinRAR,
+1. Open `ae_neg.kpf` as a `.zip` archive (for example with 7-Zip, WinRAR,
    or `unzip`) and extract `materials/ND-IR_rim.png` into `$GAME_DIR/res/`
    (producing `$GAME_DIR/res/materials/ND-IR_rim.png`; `modinfo.json` is not
    needed in `res/`).
-2. Make sure `no_enemy_glow.kpf` is not also enabled in **Extras** → **Mods**
+2. Make sure `ae_neg.kpf` is not also enabled in **Extras** → **Mods**
    (remove it from `$GAME_DIR/mods/` if previously copied there).
 3. To uninstall or disable later, delete `$GAME_DIR/res/materials/ND-IR_rim.png`.
 
