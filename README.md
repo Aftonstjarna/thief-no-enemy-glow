@@ -25,6 +25,22 @@ pitch-black shadows.
    (loaded above **Remastered Graphics** if load order matters), and click
    **Apply**.
 
+### Alternative: Extract into `res/` (avoids load-order issues)
+
+The game's default `uber_mod_path` (`./res+kpf:/ubermod`) loads
+`$GAME_DIR/res/` at highest priority (above **Remastered Graphics**, Fan
+Missions, and `mods/`), avoiding **Remastered Graphics** occasionally sorting
+above the mod in load order, with no `cam_mod.ini` edits or `-local` launch flag
+required:
+
+1. Open `no_enemy_glow.kpf` as a `.zip` archive (for example with 7-Zip, WinRAR,
+   or `unzip`) and extract `materials/ND-IR_rim.png` into `$GAME_DIR/res/`
+   (producing `$GAME_DIR/res/materials/ND-IR_rim.png`; `modinfo.json` is not
+   needed in `res/`).
+2. Make sure `no_enemy_glow.kpf` is not also enabled in **Extras** → **Mods**
+   (remove it from `$GAME_DIR/mods/` if previously copied there).
+3. To uninstall or disable later, delete `$GAME_DIR/res/materials/ND-IR_rim.png`.
+
 ## What It Changes
 
 Overrides `materials/ND-IR_rim.png` from the Remastered Graphics pack with
