@@ -6,8 +6,8 @@ import shutil
 import zipfile
 from pathlib import Path
 
-MOD_NAME = 'no_enemy_glow'
-README_NAME = 'no_enemy_glow-README.md'
+MOD_NAME = 'ae_neg'
+README_NAME = 'ae_neg-README.md'
 NON_EXTERNAL_DIRS = {"src", "dist", "build", "scripts", "tests", "docs", "images", "__pycache__"}
 
 
