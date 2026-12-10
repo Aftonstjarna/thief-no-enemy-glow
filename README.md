@@ -34,18 +34,26 @@ above the mod in load order, with no `cam_mod.ini` edits or `-local` launch flag
 required:
 
 1. Open `ae_neg.kpf` as a `.zip` archive (for example with 7-Zip, WinRAR,
-   or `unzip`) and extract `materials/ND-IR_rim.png` into `$GAME_DIR/res/`
-   (producing `$GAME_DIR/res/materials/ND-IR_rim.png`; `modinfo.json` is not
-   needed in `res/`).
+   or `unzip`) and extract its `materials/` and `obj/` folders into
+   `$GAME_DIR/res/` (producing `$GAME_DIR/res/materials/ND-IR_rim.png`,
+   `$GAME_DIR/res/materials/ae_neg_liq_ir.png`,
+   `$GAME_DIR/res/obj/txt16/ND-warrorliq.mtl`, and
+   `$GAME_DIR/res/obj/txt16/ND-garrowliq.mtl`; `modinfo.json` is not needed in
+   `res/`).
 2. Make sure `ae_neg.kpf` is not also enabled in **Extras** → **Mods**
    (remove it from `$GAME_DIR/mods/` if previously copied there).
-3. To uninstall or disable later, delete `$GAME_DIR/res/materials/ND-IR_rim.png`.
+3. To uninstall or disable later, delete those extracted files under
+   `$GAME_DIR/res/materials/` and `$GAME_DIR/res/obj/txt16/`.
 
 ## What It Changes
 
-Overrides `materials/ND-IR_rim.png` from the Remastered Graphics pack with
-solid black (`#000000`), removing the unshaded rim highlight without affecting
-normal in-game lighting.
+- Overrides `materials/ND-IR_rim.png` from the Remastered Graphics pack with
+  solid black (`#000000`), removing the unshaded rim highlight without affecting
+  normal in-game lighting.
+- Redirects `obj/txt16/ND-warrorliq.mtl` (Water Arrow) and
+  `obj/txt16/ND-garrowliq.mtl` (Gas Arrow) from `materials/ND-IR_rim.png` to a
+  dedicated grazing-angle incidence ramp (`materials/ae_neg_liq_ir.png`) so
+  their `INV_SRC_ALPHA` crystal translucency is preserved.
 
 ## Changelog
 
