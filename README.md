@@ -55,6 +55,10 @@ required:
 
 ## Changelog
 
+### v1.1.0
+- Preserved Water Arrow (`ND-warrorliq.mtl`) and Gas Arrow (`ND-garrowliq.mtl`) crystal translucency by redirecting them to a dedicated grazing-angle incidence ramp (`materials/ae_neg_liq_ir.png`).
+- Shortened the archive filename to `ae_neg.kpf` and packaged releases as root-extract `ae_neg-1.1.0.zip` alongside the alternate loose-file `ae_neg-1.1.0-res.zip`.
+
 ### v1.0
 - Initial release: removes the unshaded dark-room rim glow added by the
   Remastered Graphics pack.
